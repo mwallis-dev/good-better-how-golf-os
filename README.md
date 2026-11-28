@@ -84,25 +84,6 @@ contains user-approved patterns derived only from cited reflection logs.
 Approved patterns are stored in `knowledge/patterns.md`. Superseded and retired
 patterns remain there as history rather than being deleted.
 
-## Real example
-
-After a range session on **2026-07-24**, a voice note became a dated log in
-`practice-logs/2026-07-24-practice.md`. The structured reflection and the raw
-transcript live in the same file.
-
-**Good** (excerpt): lag putting stayed inside short-putt range; trial and error
-on chips led to a technique to keep; the low-point drill with irons and a
-consistent setup with hybrids and woods built confidence for the next day.
-
-**Better:** the session ran over on time; the mini driver did not match the
-success of the 3 wood.
-
-**How:** return to the mini driver after the round that week; keep working
-hybrid and wood setup.
-
-That single log is evidence, not a pattern. Over many logs, review and approval
-steps turn recurring themes into durable knowledge.
-
 ## Product design decisions
 
 | Design decision | Why |
@@ -134,11 +115,6 @@ back end. Behaviour is explicit and versioned in the project:
 The agent reads those files; it does not invent patterns or coaching advice
 without cited evidence. Skills must follow the product contract and
 `AGENTS.md`; they must not silently expand scope.
-
-## Learning and iteration
-
-_This section is a placeholder. I’ll add notes on what I’m testing, what
-changed as I used the system, and open questions from practice and rounds._
 
 ## System contract
 
